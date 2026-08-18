@@ -2,7 +2,7 @@
 
 B.Sc. (Hons) in Information Technology, Specializing in Software Engineering 4th Year Undergraduate at SLIIT<br />
 I build production ready web and mobile apps and practical AI/ML solutions.  
-**Currently:** Software Engineer Intern at [ClusterX](https://clusterx.io/)<br />
+**Currently:** Associate Software Engineer at [ClusterX](https://clusterx.io/)<br />
 **Contact:** [shalonfernando52@gmail.com](mailto:shalonfernando52@gmail.com)  • [Resume (PDF)](./Assets/ShalonCV.pdf)
 
 ---

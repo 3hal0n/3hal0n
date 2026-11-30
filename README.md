@@ -48,9 +48,28 @@ I build production ready web and mobile apps and practical AI/ML solutions.
 ![Profile views](https://komarev.com/ghpvc/?username=3hal0n&color=blue)
 
 ---
-### Latest Blog posts:
+### Featured Technical Writing & Publications
+
 <div style="margin-top:8px;">
   <table style="width:100%; border-collapse:collapse; margin-top:8px;">
+    <tr>
+      <td style="width:160px; vertical-align:top; padding-right:12px;">
+        <a target="_blank" href="https://medium.com/gitconnected/self-hosting-inngest-behind-a-caddy-gateway-587941a4fcb6">
+          <img src="./Assets/inngest-caddy.webp" alt="Self-Hosting Inngest Behind a Caddy Gateway" style="width:150px; height:auto; border-radius:6px; box-shadow:0 2px 6px rgba(0,0,0,0.25);" />
+        </a>
+      </td>
+      <td style="vertical-align:top;">
+        <a target="_blank" href="https://medium.com/gitconnected/self-hosting-inngest-behind-a-caddy-gateway-587941a4fcb6" style="text-decoration:none; color:inherit;">
+          <strong style="font-size:18px;">Self-Hosting Inngest Behind a Caddy Gateway</strong>
+        </a>
+        <div style="color:#8b8b8b; font-size:13px; margin-top:6px;">Published in Level Up Coding (gitconnected)</div>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<div style="margin-top:8px;">
+  <table style="width:100%; border-collapse:collapse;">
     <tr>
       <td style="width:160px; vertical-align:top; padding-right:12px;">
         <a target="_blank" href="https://medium.com/gitconnected/locking-down-your-app-the-better-auth-way-a-deep-dive-into-2fa-passwords-sessions-and-accounts-97b92cdc5190">
@@ -61,7 +80,7 @@ I build production ready web and mobile apps and practical AI/ML solutions.
         <a target="_blank" href="https://medium.com/gitconnected/locking-down-your-app-the-better-auth-way-a-deep-dive-into-2fa-passwords-sessions-and-accounts-97b92cdc5190" style="text-decoration:none; color:inherit;">
           <strong style="font-size:18px;">Locking Down Your App The Better Auth Way: A Deep Dive Into 2FA, Passwords, Sessions, and Accounts</strong>
         </a>
-        <div style="color:#8b8b8b; font-size:13px; margin-top:6px;">Read on Medium</div>
+        <div style="color:#8b8b8b; font-size:13px; margin-top:6px;">Published in Level Up Coding (gitconnected)</div>
       </td>
     </tr>
   </table>
@@ -79,7 +98,7 @@ I build production ready web and mobile apps and practical AI/ML solutions.
         <a target="_blank" href="https://medium.com/@shalonfernando52/i-built-a-fraud-detection-system-that-explains-itself-heres-what-i-learned-bcd5e522c6a7" style="text-decoration:none; color:inherit;">
           <strong style="font-size:18px;">I built a fraud-detection system that explains itself - here's what I learned</strong>
         </a>
-        <div style="color:#8b8b8b; font-size:13px; margin-top:6px;">Read on Medium</div>
+        <div style="color:#8b8b8b; font-size:13px; margin-top:6px;">Published in Level Up Coding (gitconnected)</div>
       </td>
     </tr>
   </table>
@@ -97,8 +116,7 @@ I build production ready web and mobile apps and practical AI/ML solutions.
         <a target="_blank" href="https://medium.com/@shalonfernando52/wso2-api-manager-solving-api-calamity-in-modern-enterprises-6fe457001cb0" style="text-decoration:none; color:inherit;">
           <strong style="font-size:18px;">WSO2 API Manager - Solving API Calamity in Modern Enterprises</strong>
         </a>
-        <div style="color:#8b8b8b; font-size:13px; margin-top:6px;">Read on Medium</div>
-        <!-- Optional short excerpt could go here -->
+        <div style="color:#8b8b8b; font-size:13px; margin-top:6px;">Published on Medium</div>
       </td>
     </tr>
   </table>

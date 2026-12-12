@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import base64
 import io
+import re
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -39,7 +40,6 @@ GREY = "#8a8a8a"          # --sf-text-grey: 6.3:1 on black
 LIGHT_GREY = "#6d6d6d"    # --sf-light-grey: 5.3:1 on white, used for light mode
 HAIR_DARK = "#242424"     # --sf-dark-grey
 HAIR_LIGHT = "#d9d9d9"
-MARK = "#fb923c"          # SF monogram
 
 
 # ── Type ────────────────────────────────────────────────────────────────
@@ -198,11 +198,25 @@ def cover(img: Image.Image, w: int, h: int, focus_y: float = 0.5) -> Image.Image
 
 # ── Pieces ──────────────────────────────────────────────────────────────
 
-MARK_SVG = (
-    '<g fill="none" stroke="{c}" stroke-width="9" stroke-linecap="square" stroke-miterlimit="10">'
-    '<polyline points="40,8 14,40 46,58 20,92"/><line x1="68" y1="8" x2="68" y2="92"/>'
-    '<line x1="65" y1="32" x2="90" y2="14"/><line x1="65" y1="52" x2="90" y2="34"/></g>'
-)
+def sf_paths(portfolio: Path):
+    """S and F outlines of the site's SF ligature (src/lib/sfLogo.js, Suisse Bold)."""
+    js = (portfolio / "src/lib/sfLogo.js").read_text(encoding="utf-8")
+    grab = lambda name: re.search(rf'export const {name}\s*=\s*"([^"]+)"', js).group(1)
+    f_x = float(re.search(r"LIG_F_X = ([\d.]+)", js).group(1))
+    return grab("S_PATH"), grab("F_PATH"), f_x
+
+
+def ligature(portfolio: Path, fill: str, uid: str = "sf") -> str:
+    """The SF ligature, 40.54 x 30 units: the F's stem grows out of the S's bowl."""
+    s_path, f_path, f_x = sf_paths(portfolio)
+    return (
+        f'<defs><mask id="{uid}" maskUnits="userSpaceOnUse" x="-2" y="-2" width="44.54" height="34">'
+        f'<rect x="-2" y="-2" width="44.54" height="34" fill="#fff"/>'
+        f'<path d="{f_path}" transform="translate({f_x} 0)" fill="#000" stroke="#000" stroke-width="2.2" stroke-linejoin="miter"/>'
+        f'</mask></defs><path d="{s_path}" fill="{fill}" mask="url(#{uid})"/>'
+        f'<path d="{f_path}" transform="translate({f_x} 0)" fill="{fill}"/>'
+    )
+
 
 EASE_OUT = "cubic-bezier(.16,1,.3,1)"
 REDUCED = "@media (prefers-reduced-motion: reduce){*{animation:none!important}}"
@@ -257,7 +271,7 @@ def hero(portfolio: Path):
         f'<rect width="{W}" height="{H}" fill="#000" opacity=".28"/>'
         f'<rect width="{W}" height="{H}" fill="url(#t)"/><rect width="{W}" height="{H}" fill="url(#b)"/>'
     )
-    mark = f'<g transform="translate({M} 26) scale(.3)">{MARK_SVG.format(c=MARK)}</g>'
+    mark = f'<g transform="translate({M} 24) scale(.72)">{ligature(portfolio, WHITE, "hm")}</g>'
     body = (
         bg + scrim + mark
         + f'<path class="t" fill="{WHITE}" d="{"".join(tag)}"/>'
@@ -479,8 +493,10 @@ def stack():
     themed("stack", build)
 
 
-def footer_mark():
-    write("mark.svg", svg(100, 100, MARK_SVG.format(c=MARK), "Shalon Fernando monogram"))
+def footer_mark(portfolio: Path):
+    """The site's favicon tile: white SF ligature on a black rounded square."""
+    tile = f'<rect width="64" height="64" rx="12" fill="{BLACK}"/><g transform="translate(7.5 14.5) scale(1.2)">{ligature(portfolio, WHITE, "fm")}</g>'
+    write("mark.svg", svg(64, 64, tile, "Shalon Fernando SF monogram"))
 
 
 def main():
@@ -507,7 +523,7 @@ def main():
         project_card(a.portfolio, p, 600)
     recognition()
     stack()
-    footer_mark()
+    footer_mark(a.portfolio)
 
 
 if __name__ == "__main__":

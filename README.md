@@ -109,8 +109,8 @@ Also: [SHARP](https://github.com/SHARPResearch/self-healing-framework), a self-h
 </picture>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=3hal0n&show_icons=true&hide_border=true&border_radius=0&bg_color=000000&title_color=ffffff&text_color=8a8a8a&icon_color=ffffff&ring_color=fb923c" height="165" alt="GitHub stats for 3hal0n" />
-  <img src="https://streak-stats.demolab.com/?user=3hal0n&hide_border=true&border_radius=0&background=000000&stroke=242424&ring=fb923c&fire=fb923c&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=8a8a8a&dates=8a8a8a" height="165" alt="Contribution streak for 3hal0n" />
+  <img src="https://github-readme-stats.vercel.app/api?username=3hal0n&show_icons=true&hide_border=true&border_radius=0&bg_color=000000&title_color=ffffff&text_color=8a8a8a&icon_color=ffffff&ring_color=ffffff" height="165" alt="GitHub stats for 3hal0n" />
+  <img src="https://streak-stats.demolab.com/?user=3hal0n&hide_border=true&border_radius=0&background=000000&stroke=242424&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=8a8a8a&dates=8a8a8a" height="165" alt="Contribution streak for 3hal0n" />
 </p>
 
 <a href="https://git-wrapped.com/profiles/3hal0n"><img src="https://git-wrapped.com/api/github/wrapped-card?username=3hal0n&theme=0" width="640" alt="My 2026 GitHub Wrapped" /></a>
